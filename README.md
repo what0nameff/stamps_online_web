@@ -17,7 +17,7 @@ The first version of the book was a single HTML file. This repository is that bo
 | Type | Architects Daughter, Mynerve, Plus Jakarta Sans |
 | Style | Tailwind CSS 4, and a hand-written book stylesheet in `src/styles.css` |
 | Stamp catalogue | PostgreSQL, table `stamp_plate`, read with `pg` |
-| Postal figures | European Commission, DG GROW (letters and parcels, 2012–2024), with World Bank income groups |(It is no longer in use, now use colnect db)
+| Postal figures | European Commission, DG GROW (letters and parcels, 2012–2024), with World Bank income groups (It is no longer in use, now use colnect db)|
 | Accounts | Better Auth, email and password. There is no mail server |
 | Process | systemd, user `postmark`. Caddy proxies HTTPS to `127.0.0.1:3000` |
 
@@ -64,7 +64,7 @@ Set these in the environment before the process starts. Do not commit them.
 ```
 BETTER_AUTH_URL=https://re-dreaming.com
 BETTER_AUTH_SECRET=
-DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432/postmark
+DATABASE_URL=postgresql://USER:xxx@HOST:xxxx/postmark
 ```
 
 On the server the app is `/opt/postmark` and the process user is `postmark`. If `.output` belongs to root, the next build stops with `EACCES` until that directory is given back.
